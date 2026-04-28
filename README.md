@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/bionicbutterfly13-dionysus-ralph-orchestrator-badge.png)](https://mseep.ai/app/bionicbutterfly13-dionysus-ralph-orchestrator)
+
 # Ralph Orchestrator
 
 [![Documentation](https://img.shields.io/badge/docs-mkdocs-blue)](https://mikeyobrien.github.io/ralph-orchestrator/)
